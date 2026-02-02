@@ -53,7 +53,7 @@ pub use channel::AudioControl;
 pub use source::AudioSource;
 pub use spatial::{
     DefaultSpatialRadius, SpatialAudioEmitter, SpatialAudioPlugin, SpatialAudioReceiver,
-    SpatialRadius,
+    SpatialDampingCurve, SpatialRadius,
 };
 /// Most commonly used types
 pub mod prelude {
@@ -90,7 +90,9 @@ pub mod prelude {
     #[cfg(feature = "wav")]
     pub use crate::source::wav_loader::*;
     #[doc(hidden)]
-    pub use crate::spatial::{SpatialAudioEmitter, SpatialAudioPlugin, SpatialAudioReceiver};
+    pub use crate::spatial::{
+        SpatialAudioEmitter, SpatialAudioPlugin, SpatialAudioReceiver, SpatialDampingCurve,
+    };
     #[doc(hidden)]
     pub use crate::{Audio, AudioPlugin, MainTrack};
     pub use kira::{

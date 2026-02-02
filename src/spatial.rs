@@ -79,8 +79,9 @@ pub struct SpatialRadius {
     pub radius: f32,
 }
 
+/// Component for spatial damping curves
 #[derive(Component)]
-struct SpatialDampingCurve(EaseFunction);
+pub struct SpatialDampingCurve(pub EaseFunction);
 
 impl Default for SpatialDampingCurve {
     fn default() -> Self {
