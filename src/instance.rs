@@ -66,6 +66,11 @@ impl AudioInstance {
     pub fn seek_by(&mut self, amount: f64) {
         self.handle.seek_by(amount);
     }
+
+    /// Get a reference to the underlying static sound handle
+    pub fn get_handle(&self) -> &StaticSoundHandle {
+        &self.handle
+    }
 }
 
 /// Extension trait to remove some boilerplate when
